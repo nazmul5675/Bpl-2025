@@ -1,0 +1,222 @@
+[
+    {
+        "playerId": 1,
+        "name": "Shakib Al Hasan",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co/SwTDDr0X/0c11db2c0506a166be5bebeb6936b082.jpg",
+        "role": "All-Rounder",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Slow left-arm orthodox",
+        "biddingPrice": 120000,
+        "rating": 5
+    },
+    {
+        "playerId": 2,
+        "name": "Tamim Iqbal",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/zV0BtYTc/ba1710c1a89b487d52cdf3be62e54124.jpg",
+        "role": "Batsman",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Right-arm offbreak",
+        "biddingPrice": 95000,
+        "rating": 4
+    },
+    {
+        "playerId": 3,
+        "name": "Taskin Ahmed",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/gbPhKfnD/e44c84ece71e2fc5f8780533e11645a8.jpg",
+        "role": "Bowler",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Right-arm fast",
+        "biddingPrice": 85000,
+        "rating": 4
+    },
+    {
+        "playerId": 4,
+        "name": "Litton Das",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/9k3Dn6kp/40b3b27874520c6b7fbae7c481575668.jpg",
+        "role": "Wicketkeeper Batsman",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Wicketkeeper",
+        "biddingPrice": 90000,
+        "rating": 4
+    },
+    {
+        "playerId": 5,
+        "name": "Mustafizur Rahman",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/j9dzGDj1/fe8acf79b6388123ebf65800646ce6d0.jpg",
+        "role": "Bowler",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Left-arm fast-medium",
+        "biddingPrice": 100000,
+        "rating": 5
+    },
+    {
+        "playerId": 6,
+        "name": "Mehidy Hasan Miraz",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/ZvMN0Yq/1697d6418cbda8e3b0daaf721121eaf6.jpg",
+        "role": "All-Rounder",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Right-arm offbreak",
+        "biddingPrice": 85000,
+        "rating": 4
+    },
+    {
+        "playerId": 7,
+        "name": "Najmul Hossain Shanto",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/ycvgL4GN/dfa91f39e9d31895e2b464b898dbf196.jpg",
+        "role": "Batsman",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Wicketkeeper",
+        "biddingPrice": 80000,
+        "rating": 3
+    },
+    {
+        "playerId": 8,
+        "name": "Andre Russell",
+        "country": "West Indies",
+        "image": "https://i.ibb.co.com/PvCGT6nD/4b631ef52f9e9bc577bcd0d132059c64.jpg",
+        "role": "All-Rounder",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Right-arm fast-medium",
+        "biddingPrice": 150000,
+        "rating": 5
+    },
+    {
+        "playerId": 9,
+        "name": "David Warner",
+        "country": "Australia",
+        "image": "https://i.ibb.co.com/GQwLDr7N/eb591693483cbbd42a5aefe483d7d0be.jpg",
+        "role": "Batsman",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Right-arm legbreak",
+        "biddingPrice": 145000,
+        "rating": 5
+    },
+    {
+        "playerId": 10,
+        "name": "Rashid Khan",
+        "country": "Afghanistan",
+        "image": "https://i.ibb.co.com/F44R6fY6/4fdb0d6005e4f27a84036af624d7caf9.jpg",
+        "role": "Bowler",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Right-arm legbreak googly",
+        "biddingPrice": 140000,
+        "rating": 5
+    },
+    {
+        "playerId": 11,
+        "name": "Virat Kohli",
+        "country": "India",
+        "image": "https://i.ibb.co.com/PvDr62kQ/dd9d1227e3225696445259fe0137bc64.jpg",
+        "role": "Batsman",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Right-arm medium",
+        "biddingPrice": 160000,
+        "rating": 5
+    },
+    {
+        "playerId": 12,
+        "name": "Babar Azam",
+        "country": "Pakistan",
+        "image": "https://i.ibb.co.com/WNkBM3DX/eff2b47962376d5554f11b7ad9e2ecb5.jpg",
+        "role": "Batsman",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Right-arm offbreak",
+        "biddingPrice": 155000,
+        "rating": 5
+    },
+    {
+        "playerId": 13,
+        "name": "Ben Stokes",
+        "country": "England",
+        "image": "https://i.ibb.co.com/TB6qXY1s/7f314388a995ed1fb3e5a2cb25ef586b.jpg",
+        "role": "All-Rounder",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Right-arm fast-medium",
+        "biddingPrice": 150000,
+        "rating": 5
+    },
+    {
+        "playerId": 14,
+        "name": "Kane Williamson",
+        "country": "New Zealand",
+        "image": "https://i.ibb.co.com/Q3ZR761d/fb9765be301f941056e7d35cdda9bb58.jpg",
+        "role": "Batsman",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Right-arm offbreak",
+        "biddingPrice": 145000,
+        "rating": 5
+    },
+    {
+        "playerId": 15,
+        "name": "Steve Smith",
+        "country": "Australia",
+        "image": "https://i.ibb.co.com/Pzr4fgW2/b1c7e112e04f487000a9d3ef4274a1b8.jpg",
+        "role": "Batsman",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Right-arm legbreak",
+        "biddingPrice": 142000,
+        "rating": 4
+    },
+    {
+        "playerId": 16,
+        "name": "Glenn Maxwell",
+        "country": "Australia",
+        "image": "https://i.ibb.co.com/RT0hPT7W/fffc9d8ccfbc7aeeadc9e8604e4ef440.jpg",
+        "role": "All-Rounder",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Right-arm offbreak",
+        "biddingPrice": 148000,
+        "rating": 4
+    },
+    {
+        "playerId": 17,
+        "name": "Jos Buttler",
+        "country": "England",
+        "image": "https://i.ibb.co.com/kVDKn6qK/d18e162a18e9bb1eab5b679f595f0c70.jpg",
+        "role": "Wicketkeeper Batsman",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Wicketkeeper",
+        "biddingPrice": 152000,
+        "rating": 5
+    },
+    {
+        "playerId": 18,
+        "name": "Shaheen Afridi",
+        "country": "Pakistan",
+        "image": "https://i.ibb.co.com/yFygQ99n/7e050416a9eb8f542066371ae6da79b3.jpg",
+        "role": "Bowler",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Left-arm fast",
+        "biddingPrice": 138000,
+        "rating": 4
+    },
+    {
+        "playerId": 19,
+        "name": "Quinton de Kock",
+        "country": "South Africa",
+        "image": "https://i.ibb.co.com/QvTZ81y2/8e751342a408962edddfc8e4c6f1446d.jpg",
+        "role": "Wicketkeeper Batsman",
+        "battingStyle": "Left-hand Bat",
+        "bowlingStyle": "Wicketkeeper",
+        "biddingPrice": 147000,
+        "rating": 5
+    },
+    {
+        "playerId": 20,
+        "name": "Trent Boult",
+        "country": "New Zealand",
+        "image": "https://i.ibb.co.com/qM9VX6t2/0cbb3600ab7bd79ba167f9a2fa7483d7.jpg         ",
+        "role": "Bowler",
+        "battingStyle": "Right-hand Bat",
+        "bowlingStyle": "Left-arm fast-medium",
+        "biddingPrice": 141000,
+        "rating": 5
+    }
+]

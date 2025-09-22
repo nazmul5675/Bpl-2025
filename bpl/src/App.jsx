@@ -1,33 +1,39 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import { Suspense, useState } from 'react'
 import './App.css'
+import Players from './Component/Players/Players'
+import Navbar from './Component/Navbar/Navbar'
+import Banner from './Component/Banner/Banner'
+import AvailablePlayer from './Component/AvailablePlayer/AvailablePlayer'
+
 
 function App() {
-  const [count, setCount] = useState(0)
+  const playersPromise = fetch('player.json')
+    .then(res => res.json())
+  // for coin update
+  const [coin, setCoin] = useState(6000);
+  const addSixThousandCoin = () => {
+    const coins = coin + 6000;
+    setCoin(coins)
+
+  }
+  // for btn color change
+  const [isActive, setIsActive] = useState(true)
+  const handleIsActive = (on) => {
+    return setIsActive(!on)
+  }
 
   return (
+
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      {/* navbar */}
+      <Navbar coin={coin} ></Navbar>
+      {/* Banner */}
+      <Banner addSixThousandCoin={addSixThousandCoin}></Banner>
+      {/* AvailablePlayer */}
+      <AvailablePlayer isActive={isActive} handleIsActive={handleIsActive}></AvailablePlayer>
+      <Suspense fallback={<>Loading........</>}>
+        <Players playersPromise={playersPromise}></Players>
+      </Suspense>
     </>
   )
 }
